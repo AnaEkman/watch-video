@@ -1,0 +1,7 @@
+videos/
+.venv/
+.bootstrap/
+.python/
+.models/
+__pycache__/
+.DS_Store
