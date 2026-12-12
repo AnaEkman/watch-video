@@ -81,6 +81,19 @@ Watching a TikTok takes about 10 to 25 seconds; the research adds up to a minute
 
 [yt-dlp](https://github.com/yt-dlp/yt-dlp), YouTube's public search suggestions, [ffmpeg](https://ffmpeg.org/) and [faster-whisper](https://github.com/SYSTRAN/faster-whisper).
 
+## Install with Claude Code
+
+```
+claude plugin marketplace add AnaEkman/ekmangtm-skills
+claude plugin install watch-video@ekmangtm
+```
+
+Or copy the folder under `skills/` into your own skills folder.
+
+## License
+
+Apache License 2.0. You may use, change and share this, including at work and in client projects. Keep the `LICENSE` and `NOTICE` files with any copy you share. See [LICENSE](LICENSE).
+
 ## Author
 
 Built by Ana Ekman. Feedback and suggestions welcome through Issues.
